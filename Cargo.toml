@@ -1,0 +1,10 @@
+[package]
+name = "basic_encrypt"
+version = "0.1.0"
+edition = "2024"
+description = "A simple library containing basic encrypting methods like base64 and hex encoding/decoding."
+license = "MIT"
+
+[dependencies]
+base64 = "0.22.1"
+hex = "0.4.3"
